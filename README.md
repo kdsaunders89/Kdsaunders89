@@ -1,11 +1,11 @@
 # <a href="https://www.linkedin.com/in/kevsaunders/">Kevon Saunders</a>'s IT and Cybersecurity Project Portfolio 🔐
 
-I'm passionate about cybersecurity and love tackling complex challenges through hands-on projects. From vulnerability management to threat detection, these projects allow me to dive deep into the ever-evolving landscape of cybersecurity. Please feel free to check them out and see the work I’ve put into enhancing security operations and processes!
+I'm an IT professional focused on cybersecurity risk management, Governance, Risk & Compliance (GRC), and information security. Through hands-on projects, I apply industry frameworks such as NIST CSF 2.0, RMF, and SP 800-53 to explore risk assessment, security controls, and organizational governance. My goal is to bridge the gap between technical cybersecurity and business risk management while continuing to grow in the field.
 
 
 ## 🏛️ Governance, Risk, and Compliance Projects
 
-- **[GRC Standup Model — Phase 1](https://github.com/kdsaunders89/GRC_StandUp_Phase1)** — End-to-end GRC operating model simulation based on NIST CSF 2.0.
+- **[GRC Standup Model — Phase 1](https://github.com/kdsaunders89/GRC_StandUp_Phase1)**
 
 ## ⚠️ Vulnerability Management Projects
 
