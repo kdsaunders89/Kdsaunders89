@@ -15,6 +15,10 @@ I'm an IT professional focused on cybersecurity risk management, Governance, Ris
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/kdsaunders89/Threat-Hunting-Simulation)**
 
+## 🕵️ Threat Intelligence and MITRE ATT&CK
+
+- **[AppleJeus Threat Intelligence Report](https://github.com/kdsaunders89/AppleJeus-Threat-Intelligence-Report)**
+
 <hr/>
 
 ## 🤳 Connect With Me
