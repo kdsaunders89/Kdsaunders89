@@ -1,25 +1,22 @@
 # <a href="https://www.linkedin.com/in/kevsaunders/">Kevon Saunders</a>'s IT and Cybersecurity Project Portfolio 🔐
 
-I'm an IT professional focused on cybersecurity risk management, Governance, Risk & Compliance (GRC), and information security. Through hands-on projects, I apply industry frameworks such as NIST CSF 2.0, the Risk Management Framework (RMF), and NIST SP 800-53 to explore risk assessment, security controls, and organizational governance.
+I'm an IT professional with 10+ years of experience supporting secure enterprise and federal environments, with a growing focus on Cybersecurity Risk Management, Threat Intelligence, and Information Security.
 
-My work centers on understanding how cyber threats translate into organizational and business risk, evaluating their potential impact, and identifying how organizations should respond. My goal is to bridge the gap between technical cybersecurity and business risk management while continuing to develop my expertise in cybersecurity strategy and risk management.
+Through hands-on projects, I explore how cyber threats translate into organizational and business risk, using industry frameworks such as NIST CSF 2.0, RMF, NIST SP 800-53, and MITRE ATT&CK to investigate threats, assess vulnerabilities, evaluate security controls, and identify risk mitigation strategies.
 
+My goal is to bridge the gap between technical cybersecurity and business risk management.
 
-## 🏛️ Governance, Risk, and Compliance Projects
+## ⚠️ Vulnerability Management
 
-- **[GRC Standup Model — Phase 1](https://github.com/kdsaunders89/GRC_StandUp_Phase1)**
+- **[Vulnerability Management Program Implementation](https://github.com/kdsaunders89/Vulnerability-Management)**
 
-## ⚠️ Vulnerability Management Projects
-
-- **[Vulnerability Management Program Implementation](https://github.com/kdsaunders89/Vulnerability-Management/tree/main)**
-
-## 🚨 Threat Hunting and Security Operations
+## 🚨 Threat Hunting & Security Operations
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/kdsaunders89/Threat-Hunting-Simulation)**
 
-## 🕵️ Threat Intelligence and MITRE ATT&CK
+## 🕵️ Cyber Threat Intelligence & MITRE ATT&CK
 
-- **[AppleJeus Threat Intelligence Report](https://github.com/kdsaunders89/AppleJeus-Threat-Intelligence-Report)**
+- **[AppleJeus Cyber Threat Intelligence Report](https://github.com/kdsaunders89/AppleJeus-Threat-Intelligence-Report)**
 
 <hr/>
 
