@@ -10,7 +10,7 @@ My focus is helping organizations establish effective security governance, manag
 
 ## 🏢 Corvantis Information Security Management Program
 
-- **[Information Security Policy](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/CC-ISP-001-Information-Security-Policy.md)**
+- **[Information Security Policy Development](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/01-Information-Security-Policy-Development/README.md)**
 - **[Corvantis Enterprise Cybersecurity Risk Register](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/02-Enterprise-Risk-Register/README.md)**
 - **[Third-Party Vendor Security Assessment](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/03-Third-Party-Vendor-Assessment/README.md)**
 - **[Executive Business Impact Analysis — RISK-005](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/04-Executive-Business-Impact-Analysis/README.md)**
