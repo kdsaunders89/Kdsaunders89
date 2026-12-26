@@ -8,19 +8,19 @@ Through practical security assessments and risk management projects, I translate
 
 My focus is helping organizations establish effective security governance, manage cybersecurity risk, and maintain security controls that protect business operations and critical information assets.
 
-## Corvantis Information Security Management Program
+## 🏢 Corvantis Information Security Management Program
 
 - **[Corvantis Corporation — Enterprise Cybersecurity Governance & Risk Management Project](https://github.com/kdsaunders89/Kdsaunders89/tree/main/Corvantis-Corporation)**
 
-## Vulnerability Management
+## ⚠️ Vulnerability Management
 
 - **[Vulnerability Management Program Implementation](https://github.com/kdsaunders89/Vulnerability-Management)**
 
-## Cyber Threat Intelligence & MITRE ATT&CK
+## 🕵️ Cyber Threat Intelligence & MITRE ATT&CK
 
 - **[AppleJeus Cyber Threat Intelligence Report](https://github.com/kdsaunders89/AppleJeus-Threat-Intelligence-Report)**
 
-## Connect With Me
+## 🤳 Connect With Me
 
 [<img align="left" alt="___________ | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
 [<img align="left" alt="___________ | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
