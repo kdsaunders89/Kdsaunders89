@@ -1,8 +1,10 @@
 # Corvantis Corporation — Enterprise Cybersecurity Governance & Risk Management
 
-A fictional enterprise technology and IT services company used to demonstrate the practical application of cybersecurity governance, risk management, compliance, and security operations.
+Corvantis Corporation is a fictional enterprise technology and IT services company created to demonstrate how an organization can structure and improve its cybersecurity program using NIST CSF 2.0, NIST SP 800-37 Rev. 2 (Risk Management Framework), NIST SP 800-53, and related risk-management practices.
 
-This project explores how an organization can establish and improve its cybersecurity program using NIST CSF 2.0, NIST SP 800-53, and related risk management practices.
+The project brings together several connected parts of a cybersecurity program: security policies establish governance and protection requirements; the enterprise risk register identifies, assesses, and tracks risks and treatment decisions; and incident management practices support the detection, response, and recovery process. Together, these artifacts show how an organization can govern cybersecurity, understand its risk, establish safeguards, and manage security incidents.
+
+The sections below organize the available artifacts by their primary alignment to the six NIST CSF 2.0 Core Functions. This is a navigation and alignment structure, not a claim that Corvantis has fully implemented every CSF outcome or completed every RMF activity. Operational effectiveness would require implementation evidence and control assessment.
 
 ## Completed Artifacts Organized by NIST CSF 2.0 Core Function
 
@@ -48,12 +50,6 @@ Establishes how the organization manages and coordinates response to cybersecuri
 Supports restoration of affected systems and services and improvement following incidents.
 
 - [Incident Management Policy (CC-IMP-001)](CC-IMP-001-Incident-Management-Policy.md) — Establishes recovery activities, post-incident reviews, lessons learned, and corrective-action tracking.
-
-## Project Approach
-
-The workstreams are connected: policy establishes governance expectations, the risk register documents organizational risks and treatment activities, the gap analysis identifies weaknesses in the cybersecurity program, and the executive business impact analysis translates cybersecurity concerns into business implications for leadership.
-
-The NIST CSF Core Function organization above is a portfolio navigation and alignment view. It does not by itself demonstrate that Corvantis has fully implemented or achieved every outcome within a Function. The policies and risk register represent documented governance and risk-management artifacts; implementation evidence and control testing would be needed to assess operational effectiveness.
 
 ---
 
