@@ -32,7 +32,7 @@ The [Enterprise Cybersecurity Risk Register and POA&M](02-Enterprise-Risk-Regist
 ### 3. Cybersecurity Gap Analysis
 Evaluates whether a prospective third-party vendor's security practices meet Corvantis's security requirements before onboarding.
 
-- [Third-Party Vendor Security Assessment](03-Third-Party-Vendor-Assessment/README.md) — Reviews the vendor's completed security questionnaire against two selected Corvantis control areas: access control and authentication, and incident management and reporting. The assessment documents identified gaps, potential business risk, and a vendor-risk recommendation.
+- [Third-Party Vendor Security Assessment](03-Third-Party-Vendor-Assessment/README.md) — Demonstrates a focused gap assessment of a returned vendor security questionnaire against two Corvantis control areas: access control and authentication, and incident management and reporting. The review identifies gaps, considers business risk, and documents a proposed onboarding recommendation.
 
 ### 3. Protect (PR)
 Establishes safeguards to manage cybersecurity risks and protect systems, identities, and information.
