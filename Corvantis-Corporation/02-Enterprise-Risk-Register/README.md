@@ -4,7 +4,7 @@ This workstream documents the identification, assessment, prioritization, and tr
 
 ## Workbook
 
-**File:** `Corvantis-Enterprise-Risk-Register.xlsx`
+[**Download / View Corvantis Enterprise Risk Register (.xlsx)**](./Corvantis-Enterprise-Risk-Register.xlsx)
 
 The workbook contains three worksheets:
 
