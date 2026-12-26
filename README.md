@@ -18,52 +18,9 @@ My goal is to bridge the gap between technical cybersecurity and business risk m
 
 - **[AppleJeus Cyber Threat Intelligence Report](https://github.com/kdsaunders89/AppleJeus-Threat-Intelligence-Report)**
 
-<hr/>
+## 🏢 Enterprise Cybersecurity Governance & Risk Management
 
-## 🏢 Enterprise Cybersecurity Governance & Risk Management — Corvantis Corporation
-
-A fictional enterprise technology and IT services company used to demonstrate the practical application of cybersecurity governance, risk management, compliance, and security operations. This initiative follows the development of an enterprise cybersecurity program using NIST CSF 2.0, NIST SP 800-53, and related risk management practices.
-
-### Project 1: Information Security Policy Development
-**Status: In Progress**
-
-Developing an enterprise Information Security Policy and supporting policies that establish security governance, organizational responsibilities, and baseline security expectations.
-
-- Establish policy ownership, approval, review, and enforcement requirements.
-- Define security responsibilities across the organization.
-- Develop supporting policies for acceptable use, access control, incident response, data classification, and authentication.
-- Use NIST CSF 2.0 to guide policy development.
-
-### Project 2: Enterprise Cybersecurity Risk Register
-**Status: Planned**
-
-Identify, assess, prioritize, and document cybersecurity risks that could affect Corvantis's business operations and information assets.
-
-- Identify critical assets, threats, and vulnerabilities.
-- Evaluate risk likelihood and business impact.
-- Assign risk owners and document risk responses.
-- Track mitigation activities and residual risk.
-
-### Project 3: Cybersecurity Gap Analysis
-**Status: Planned**
-
-Evaluate Corvantis's cybersecurity posture against selected NIST CSF 2.0 outcomes and identify areas requiring improvement.
-
-- Establish the desired cybersecurity outcomes.
-- Assess current practices and capabilities.
-- Document gaps between current and target states.
-- Prioritize recommendations and develop an improvement roadmap.
-
-### Project 4: Vulnerability Assessment & Executive Business Impact Analysis
-**Status: Planned**
-
-Analyze one selected vulnerability and translate its technical significance into business risk for executive leadership.
-
-- Research the vulnerability, affected technology, and potential exposure.
-- Assess exploitability and the potential impact on Corvantis.
-- Identify operational, financial, and reputational consequences.
-- Recommend remediation and risk-reduction actions.
-- Present findings in an executive summary focused on business impact.
+- **[Corvantis Corporation — Enterprise Cybersecurity Governance & Risk Management Project](https://github.com/kdsaunders89/Kdsaunders89/tree/main/Corvantis-Corporation)**
 
 <hr/>
 
