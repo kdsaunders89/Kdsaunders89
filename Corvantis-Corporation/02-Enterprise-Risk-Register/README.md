@@ -74,8 +74,3 @@ The workbook is organized into three worksheets:
 1. **Risk Register** — risk identification, analysis, ownership, treatment, and residual-risk tracking.
 2. **POA&M** — corrective-action planning, milestones, responsible parties, target dates, status, and evidence needed to verify completion.
 3. **Scoring Matrix** — consistent likelihood, impact, and risk-level criteria.
-
-## Portfolio Context
-
-This is Workstream 2 of the Corvantis Information Security Management Program. It demonstrates how an organization can turn identified cybersecurity and operational concerns into prioritized, owned, and trackable risk-treatment activities.
-
