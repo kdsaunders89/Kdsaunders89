@@ -29,17 +29,7 @@ This risk matters to the wider Corvantis security program. The security policies
 
 **Executive takeaway:** Outdated patches may create an opening for an attacker and expose Corvantis to business disruption, financial loss, legal and contractual issues, and reputational damage. Management should ensure the issue is addressed, confirm the current status, and require evidence that the risk has been reduced before considering it resolved.
 
-## 2. What Is the Risk and Why Does It Matter?
-
-The risk is that the Windows application server has not received the security updates needed to address known software weaknesses. If an attacker takes advantage of one of those weaknesses, they may gain unauthorized access or disrupt the server.
-
-The server supports business applications, so an issue with it could affect more than the IT department. Depending on what the application does and what information it handles, the impact could reach employees, customers, business partners, and other company systems.
-
-The current risk record does not identify the exact missing updates, the application hosted on the server, or the information the server can access. Those details should be confirmed before Corvantis makes claims about a specific vulnerability or the amount of information that could be affected.
-
-The key business concern is straightforward: **a weakness in one server could interrupt business services, expose information, and create costs and obligations for the wider organization.**
-
-## 3. Potential Business Impact
+## 2. Potential Business Impact
 
 ### Operational impact
 
@@ -110,7 +100,7 @@ Possible effects include:
 
 Even after systems are restored, Corvantis may need time and effort to rebuild customer confidence. The company may have to show that the problem was addressed and that steps were taken to prevent a similar incident.
 
-## 4. Potential Financial Impact
+## 3. Potential Financial Impact
 
 The exact financial impact cannot be calculated from the current risk register because Corvantis has not provided actual revenue, employee costs, application usage, customer numbers, recovery expenses, or contract terms.
 
@@ -140,7 +130,7 @@ The figures are not probabilities and do not mean Corvantis is expected to lose 
 
 **Financial takeaway:** Addressing the patching issue requires planned time and resources. Leaving the risk unresolved could expose Corvantis to larger and less predictable costs if an incident occurs. Management should compare the cost of addressing the issue now with the potential business cost of dealing with a serious incident later.
 
-## 5. What Management Needs to Understand and Decide
+## 4. What Management Needs to Understand and Decide
 
 Management does not need to make the technical changes to the server. It does need to make sure the risk is being managed and that someone is accountable for resolving it.
 
