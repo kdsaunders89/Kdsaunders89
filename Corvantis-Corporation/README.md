@@ -15,9 +15,16 @@ Establishes cybersecurity strategy, policy direction, roles, responsibilities, a
 - [Acceptable Use Policy (CC-AUP-001)](CC-AUP-001-Acceptable-Use-Policy.md) — Defines expected and prohibited use of Corvantis technology and information resources. Also supports Protect through user security responsibilities.
 
 ### 2. Identify (ID)
-Develops an understanding of organizational assets, cybersecurity risks, and areas of exposure.
+Develops an understanding of organizational assets, cybersecurity risks, and areas of exposure. The risk assessment is divided into six linked components, each with a distinct purpose and destination:
 
-- [Enterprise Cybersecurity Risk Register — Project Documentation](02-Enterprise-Risk-Register/README.md) — Documents six risk scenarios, risk assessments, owners, treatment decisions, and a supporting POA&M. The register also supports Govern through enterprise risk oversight and decision-making.
+- [Risk Identification](02-Enterprise-Risk-Register/01-Risk-Identification.md) — Defines the six cybersecurity, third-party, and operational risk scenarios and their potential business consequences.
+- [Risk Analysis and Scoring](02-Enterprise-Risk-Register/02-Risk-Analysis-and-Scoring.md) — Explains the likelihood and impact scales, scoring formula, risk thresholds, and inherent risk ratings.
+- [Risk Treatment and Response](02-Enterprise-Risk-Register/03-Risk-Treatment-and-Response.md) — Documents each risk response strategy and the planned actions to address the exposure.
+- [Risk Ownership and Accountability](02-Enterprise-Risk-Register/04-Risk-Ownership-and-Accountability.md) — Identifies assigned risk owners and defines their accountability for treatment and oversight.
+- [Risk Monitoring and Tracking](02-Enterprise-Risk-Register/05-Risk-Monitoring-and-Tracking.md) — Tracks risk status, original target dates, review expectations, and remediation evidence.
+- [Enterprise Risk Profile](02-Enterprise-Risk-Register/06-Enterprise-Risk-Profile.md) — Summarizes the overall risk distribution, categories, treatment position, and management priorities.
+
+The six components are consolidated in the [Enterprise Cybersecurity Risk Register and POA&M project documentation](02-Enterprise-Risk-Register/README.md), which provides the overall workstream overview and supporting register/POA&M context. The risk register also supports Govern through enterprise risk oversight and decision-making.
 
 ### 3. Protect (PR)
 Establishes safeguards to manage cybersecurity risks and protect systems, identities, and information.
