@@ -50,20 +50,20 @@ Evaluate Corvantis's cybersecurity posture against selected NIST CSF 2.0 outcome
 - Document gaps between current and target states.
 - Prioritize recommendations and develop an improvement roadmap.
 
-### 4. Vulnerability Assessment & Executive Business Impact Analysis
+### 4. Executive Business Impact Analysis
 **Status: Planned**
 
-Analyze one selected vulnerability and translate its technical significance into business risk for executive leadership.
+Translate a selected cybersecurity issue or risk into business terms to help executive leadership understand potential consequences and make informed risk decisions.
 
-- Research the vulnerability, affected technology, and potential exposure.
-- Assess exploitability and potential impact on Corvantis.
-- Identify operational, financial, and reputational consequences.
-- Recommend remediation and risk-reduction actions.
-- Present findings in an executive summary focused on business impact.
+- Select a relevant cybersecurity risk or issue from the Corvantis environment.
+- Evaluate potential operational, financial, reputational, and strategic impacts.
+- Explain the business significance in clear, non-technical language.
+- Identify practical recommendations and potential risk-reduction measures.
+- Present findings and recommendations in an executive-focused summary.
 
 ## Project Approach
 
-The workstreams are connected: policy establishes governance expectations, the risk register documents organizational risks and treatment activities, the gap analysis identifies weaknesses in the cybersecurity program, and the vulnerability assessment translates a technical issue into business impact.
+The workstreams are connected: policy establishes governance expectations, the risk register documents organizational risks and treatment activities, the gap analysis identifies weaknesses in the cybersecurity program, and the executive business impact analysis translates cybersecurity concerns into business implications for leadership.
 
 Project artifacts and supporting documentation will be added as each workstream is completed.
 
