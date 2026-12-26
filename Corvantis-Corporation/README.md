@@ -2,7 +2,7 @@
 
 Corvantis Corporation is a fictional enterprise technology and IT services company created to demonstrate how an organization can structure and improve its cybersecurity program using NIST CSF 2.0, NIST SP 800-37 Rev. 2 (Risk Management Framework), NIST SP 800-53, and related risk-management practices.
 
-The project brings together several connected parts of a cybersecurity program: security policies establish governance and protection requirements; the enterprise risk register identifies, assesses, and tracks risks and treatment decisions; and incident management practices support the detection, response, and recovery process. Together, these artifacts show how an organization can govern cybersecurity, understand its risk, establish safeguards, and manage security incidents.
+The project brings together connected cybersecurity activities: security policies establish governance and protection requirements; the enterprise risk register identifies, assesses, and tracks risks; incident management supports detection, response, and recovery; and a focused third-party vendor assessment demonstrates how Corvantis evaluates external security controls before onboarding a provider. Together, these artifacts show how an organization can govern cybersecurity, understand its risk, establish safeguards, and manage security incidents.
 
 The sections below organize the available artifacts by their primary alignment to the six NIST CSF 2.0 Core Functions. This is a navigation and alignment structure, not a claim that Corvantis has fully implemented every CSF outcome or completed every RMF activity. Operational effectiveness would require implementation evidence and control assessment.
 
@@ -29,6 +29,11 @@ Together, the seven steps provide a structured process for managing security ris
 
 The [Enterprise Cybersecurity Risk Register and POA&M](02-Enterprise-Risk-Register/README.md) consolidates Corvantis's six risk scenarios, risk ratings, treatment decisions, assigned owners, and corrective actions.
  
+### 3. Cybersecurity Gap Analysis
+Evaluates whether a prospective third-party vendor's security practices meet Corvantis's security requirements before onboarding.
+
+- [Third-Party Vendor Security Assessment](03-Third-Party-Vendor-Assessment/README.md) — Reviews the vendor's completed security questionnaire against two selected Corvantis control areas: access control and authentication, and incident management and reporting. The assessment documents identified gaps, potential business risk, and a vendor-risk recommendation.
+
 ### 3. Protect (PR)
 Establishes safeguards to manage cybersecurity risks and protect systems, identities, and information.
 
