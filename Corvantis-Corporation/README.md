@@ -11,10 +11,16 @@ This project explores how an organization can establish and improve its cybersec
 
 Develop an enterprise Information Security Policy and supporting policies that establish security governance, organizational responsibilities, and baseline security expectations.
 
+**Completed artifact:**
+- [Information Security Policy (CC-ISP-001)](CC-ISP-001-Information-Security-Policy.md) — Version 1.0; effective date December 26, 2026.
+
+**Workstream activities:**
 - Establish policy ownership, approval, review, and enforcement requirements.
 - Define security responsibilities across the organization.
 - Develop supporting policies for acceptable use, access control, incident response, data classification, and authentication.
 - Use NIST CSF 2.0 to guide policy development.
+
+The workstream remains in progress while supporting policies are developed.
 
 ### 2. Enterprise Cybersecurity Risk Register
 **Status: Planned**
