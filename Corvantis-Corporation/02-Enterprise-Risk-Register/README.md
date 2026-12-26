@@ -24,7 +24,7 @@ Likelihood represents the assessed chance of an event occurring; impact represen
 
 Based on the six individual entries in the register:
 
-- **Inherent risk:** 4 High, 1 Medium, and 1 Low.
+- **Risk level distribution:** 4 High, 1 Medium, and 1 Low.
 - **Risk categories:** 4 Security, 1 Third-Party, and 1 Operational.
 - **Treatment status:** 4 risks are In Progress and 2 are Open.
 
