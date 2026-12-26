@@ -34,11 +34,8 @@ A questionnaire response is a vendor assertion, not proof that a control is desi
 
 The table below connects Corvantis's internal policy requirements to relevant NIST CSF 2.0 outcomes and the vendor's questionnaire responses.
 
-| Assessment area | Corvantis requirement | NIST CSF 2.0 reference | Mapping rationale |
-|---|---|---|---|
-| Access permissions and reviews | Access Control Policy (CC-ACP-001) | **PR.AA-05** — Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties. | Relevant to role-based access and periodic management access reviews. |
-| Authentication and MFA | Password and Authentication Policy (CC-PAP-001) | **PR.AA-03** — Users, services, and hardware are authenticated. | Relevant to the vendor's authentication practices and whether MFA is applied to privileged accounts. |
-| Incident notification | Incident Management Policy (CC-IMP-001) | **RS.CO-02** — Internal and external stakeholders are notified of incidents. | Relevant to notifying Corvantis when a security incident affects its data or services and to defining notification expectations. |
+<img width="1752" height="897" alt="Control Mapping Matrix Infographic" src="https://github.com/user-attachments/assets/a641d537-76df-41aa-92bd-ad498cd2501e" />
+
 
 **Mapping note:** The NIST CSF references describe outcomes, not a prescribed technical solution or a standalone pass/fail test. Corvantis policy references represent the internal requirements selected for this fictional assessment. The mapping does not imply that NIST has endorsed the vendor or that the vendor has demonstrated conformance.
 
@@ -119,10 +116,7 @@ Delayed notification could limit Corvantis's ability to investigate, coordinate 
 
 ## 6. Gap Analysis Summary
 
-| Control area | Corvantis policy / NIST CSF 2.0 mapping | Assessment | Outstanding issue |
-|---|---|---|---|
-| Access control and authentication | CC-ACP-001 / CC-PAP-001; PR.AA-03 and PR.AA-05 | Partially meets / clarification required | Privileged MFA coverage and operation of access reviews are not established. |
-| Incident management and reporting | CC-IMP-001; RS.CO-02 | Partially meets / clarification required | Customer notification trigger, timeframe, and contractual commitment are not established. |
+<img width="1921" height="819" alt="Corvantis Cybersecurity Gap Assessment" src="https://github.com/user-attachments/assets/e2ee8d60-a4f5-4768-b155-123d8ef32f85" />
 
 ### Overall assessment
 
