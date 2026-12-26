@@ -8,14 +8,8 @@ This workstream documents how Corvantis Corporation identifies, evaluates, prior
 
 The current register contains six documented risk scenarios across three categories:
 
-| Risk ID | Risk scenario | Category | Inherent score | Inherent level | Treatment owner |
-|---|---|---|---:|---|---|
-| RISK-001 | Unpatched vulnerability on an internet-facing server | Security | 20 | High | J. Smith |
-| RISK-002 | Critical software support depends on a financially vulnerable vendor | Third-Party | 8 | Medium | M. Torres |
-| RISK-003 | Aging office Wi-Fi router could fail and disrupt work | Operational | 3 | Low | Facilities |
-| RISK-004 | Outdated Database Server 02 software could expose customer data | Security | 20 | High | IT Infrastructure Manager |
-| RISK-005 | Windows application server is running outdated patches | Security | 20 | High | IT Infrastructure Manager |
-| RISK-006 | MFA is not fully implemented across business systems and applications | Security | 15 | High | IT Department |
+<img width="2172" height="724" alt="Corvantis Cybersecurity Risk Register" src="https://github.com/user-attachments/assets/725baa70-6673-4be6-a9ec-1a87307e88ae" />
+
 
 The register captures the risk description, category, root cause, likelihood, impact, inherent score and level, existing controls, response strategy, treatment plan, assigned owner, target date, status, residual likelihood and impact, residual score and level, and last review date.
 
@@ -23,13 +17,8 @@ The register captures the risk description, category, root cause, likelihood, im
 
 Each risk is evaluated using a 1–5 likelihood scale and a 1–5 impact scale. The inherent risk score is calculated before treatment:
 
-**Risk Score = Likelihood × Impact**
+<img width="1536" height="1024" alt="Risk Scoring Matrix Infographic" src="https://github.com/user-attachments/assets/487720b7-a6e0-4285-8b2c-f600056fe22d" />
 
-| Score | Risk level |
-|---:|---|
-| 1–7 | Low |
-| 8–14 | Medium |
-| 15–25 | High |
 
 The scoring matrix provides a consistent basis for comparing risks and prioritizing treatment. Likelihood represents the assessed chance of the event occurring; impact represents the potential severity to Corvantis's operations, systems, information, or business objectives.
 
@@ -61,14 +50,8 @@ Each entry has an assigned owner and target date to support accountability and f
 
 The POA&M translates the six identified risks into assigned corrective actions and measurable milestones. Each POA&M item is linked to its corresponding risk ID so remediation can be traced back to the risk register.
 
-| POA&M ID | Related risk | Corrective action | Milestone | Responsible party | Original target date | Revised target date | Status |
-|---|---|---|---|---|---|---|---|
-| POA&M-001 | RISK-001 | Apply security patches and reduce exposure to known vulnerabilities. | Identify and verify outstanding critical vulnerabilities. | J. Smith | 2026-03-01 | To be confirmed | In Progress |
-| POA&M-002 | RISK-002 | Identify and evaluate backup vendors and establish an alternative support agreement. | Complete vendor assessment and identify an approved backup vendor. | M. Torres | 2026-05-15 | To be confirmed | Open |
-| POA&M-003 | RISK-003 | Replace the aging Wi-Fi router with a supported device and verify network connectivity. | Approve replacement and complete installation and connectivity testing. | Facilities | 2026-04-01 | To be confirmed | Open |
-| POA&M-004 | RISK-004 | Apply security patches to Database Server 02 and validate remediation through vulnerability scanning. | Identify outdated software, apply patches, and complete follow-up vulnerability scans. | IT Infrastructure Manager | 2026-11-12 | To be confirmed | In Progress |
-| POA&M-005 | RISK-005 | Apply approved Windows server patches and strengthen endpoint security monitoring. | Complete patch installation and verify server security configurations. | IT Infrastructure Manager | 2026-11-12 | To be confirmed | In Progress |
-| POA&M-006 | RISK-006 | Implement MFA across business systems and applications for remote and on-site users. | Identify systems without MFA, enable enforcement, and verify user enrollment. | IT Department | 2026-11-16 | To be confirmed | In Progress |
+<img width="1774" height="887" alt="Corvantis POA M Risk Action Dashboard" src="https://github.com/user-attachments/assets/5935a53f-f31d-4359-8810-ba22d20a44c9" />
+
 
 ### POA&M Status Summary
 
