@@ -59,9 +59,28 @@ Each entry has an assigned owner and target date to support accountability and f
 
 ## Plan of Action & Milestones (POA&M)
 
-The POA&M worksheet supports remediation tracking by documenting security weaknesses, corrective actions, milestones, responsible parties, target dates, status, completion evidence, validation, and closure.
+The POA&M translates the six identified risks into assigned corrective actions and measurable milestones. Each POA&M item is linked to its corresponding risk ID so remediation can be traced back to the risk register.
 
-The POA&M complements the risk register: the register records and prioritizes risk, while the POA&M tracks the corrective work intended to address identified weaknesses. This provides a way to monitor remediation progress and verify whether actions have been completed.
+| POA&M ID | Related risk | Corrective action | Milestone | Responsible party | Original target date | Revised target date | Status |
+|---|---|---|---|---|---|---|---|
+| POA&M-001 | RISK-001 | Apply security patches and reduce exposure to known vulnerabilities. | Identify and verify outstanding critical vulnerabilities. | J. Smith | 2026-03-01 | To be confirmed | In Progress |
+| POA&M-002 | RISK-002 | Identify and evaluate backup vendors and establish an alternative support agreement. | Complete vendor assessment and identify an approved backup vendor. | M. Torres | 2026-05-15 | To be confirmed | Open |
+| POA&M-003 | RISK-003 | Replace the aging Wi-Fi router with a supported device and verify network connectivity. | Approve replacement and complete installation and connectivity testing. | Facilities | 2026-04-01 | To be confirmed | Open |
+| POA&M-004 | RISK-004 | Apply security patches to Database Server 02 and validate remediation through vulnerability scanning. | Identify outdated software, apply patches, and complete follow-up vulnerability scans. | IT Infrastructure Manager | 2026-11-12 | To be confirmed | In Progress |
+| POA&M-005 | RISK-005 | Apply approved Windows server patches and strengthen endpoint security monitoring. | Complete patch installation and verify server security configurations. | IT Infrastructure Manager | 2026-11-12 | To be confirmed | In Progress |
+| POA&M-006 | RISK-006 | Implement MFA across business systems and applications for remote and on-site users. | Identify systems without MFA, enable enforcement, and verify user enrollment. | IT Department | 2026-11-16 | To be confirmed | In Progress |
+
+### POA&M Status Summary
+
+The six corrective actions currently have the following recorded statuses:
+
+- **4 In Progress:** POA&M-001, POA&M-004, POA&M-005, and POA&M-006.
+- **2 Open:** POA&M-002 and POA&M-003.
+- **Revised target dates:** All six are listed as **To be confirmed**; no revised dates have been established in the current plan.
+
+The status values align with the corresponding risk entries. The POA&M-003 router replacement is a planned improvement associated with a risk currently recorded as accepted; documenting the action does not change that risk response decision.
+
+The POA&M supports accountability by identifying the responsible party, original target date, corrective action, and milestone for each item. Completion should be supported by appropriate evidence, such as patch reports, vulnerability scan results, vendor assessment records, connectivity test results, or MFA enrollment and enforcement reports. These are examples of evidence to collect; they are not represented as completed in the current plan.
 
 ## Governance and Ongoing Review
 
@@ -70,7 +89,7 @@ Risk ownership, treatment decisions, target dates, status, and last-reviewed dat
 The workbook is organized into three worksheets:
 
 1. **Risk Register** — risk identification, analysis, ownership, treatment, and residual-risk tracking.
-2. **POA&M** — corrective-action planning, milestones, evidence, validation, and closure.
+2. **POA&M** — corrective-action planning, milestones, responsible parties, target dates, status, and evidence needed to verify completion.
 3. **Scoring Matrix** — consistent likelihood, impact, and risk-level criteria.
 
 ## Portfolio Context
