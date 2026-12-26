@@ -22,17 +22,11 @@ Develops an understanding of Corvantis's assets, systems, information, and cyber
 - [Prepare](02-Enterprise-Risk-Register/01-Prepare.md) — Establishes organizational context, risk priorities, technology environment, and risk-management responsibilities. This page records selected preparation information and identifies additional RMF preparation work still needed.
 - [Categorize](02-Enterprise-Risk-Register/02-Categorize.md) — Documents the six identified risk scenarios and explains the system and information categorization work required to determine potential impact to confidentiality, integrity, and availability.
 
-
 **How this fits into the NIST RMF:** This Identify section includes **Prepare** and **Categorize** because those steps establish the organizational context and determine the potential impact to systems and information. The other five RMF steps—**Select, Implement, Assess, Authorize, and Monitor**—are covered across the remaining parts of the Corvantis security program. They address choosing security controls, putting them into operation, testing their effectiveness, deciding whether the remaining risk is acceptable, and continuously monitoring the system.
 
 Together, the seven steps provide a structured process for managing security risk throughout a system's lifecycle.
 
 The [Enterprise Cybersecurity Risk Register and POA&M](02-Enterprise-Risk-Register/README.md) consolidates Corvantis's six risk scenarios, risk ratings, treatment decisions, assigned owners, and corrective actions.
- 
-### 3. Cybersecurity Gap Analysis
-Evaluates whether a prospective third-party vendor's security practices meet Corvantis's security requirements before onboarding.
-
-- [Third-Party Vendor Security Assessment](03-Third-Party-Vendor-Assessment/README.md) — Demonstrates a focused gap assessment of a returned vendor security questionnaire against two Corvantis control areas: access control and authentication, and incident management and reporting. The review identifies gaps, considers business risk, and documents a proposed onboarding recommendation.
 
 ### 3. Protect (PR)
 Establishes safeguards to manage cybersecurity risks and protect systems, identities, and information.
