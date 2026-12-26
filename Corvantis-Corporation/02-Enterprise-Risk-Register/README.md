@@ -25,11 +25,10 @@ Likelihood represents the assessed chance of an event occurring; impact represen
 Based on the six individual entries in the register:
 
 - **Inherent risk:** 4 High, 1 Medium, and 1 Low.
-- **Residual risk:** 4 Medium and 2 Low.
+- **Risk categories:** 4 Security, 1 Third-Party, and 1 Operational.
 - **Treatment status:** 4 risks are In Progress and 2 are Open.
-- **Response strategies:** 5 risks are assigned a Mitigate response and 1 is assigned Accept.
 
-The [Enterprise Risk Profile](06-Enterprise-Risk-Profile.md) provides the consolidated view of risk distribution and management priorities. Residual ratings reflect the risk expected to remain after considering existing or planned treatment measures; they should be updated when controls or treatment progress are validated.
+The [Enterprise Risk Profile](06-Enterprise-Risk-Profile.md) summarizes these figures and highlights a data-quality issue in the register image: its summary graphic shows seven risks (4 High, 2 Medium, and 1 Low), while the six individual rows show 4 High, 1 Medium, and 1 Low. The individual rows are used as the source of truth.
 
 ## Risk Treatment and Ownership
 
