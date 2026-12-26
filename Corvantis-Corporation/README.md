@@ -4,20 +4,49 @@ A fictional enterprise technology and IT services company used to demonstrate th
 
 This project explores how an organization can establish and improve its cybersecurity program using NIST CSF 2.0, NIST SP 800-53, and related risk management practices.
 
+## Completed Artifacts Organized by NIST CSF 2.0 Core Function
+
+The following structure organizes completed Corvantis artifacts by their primary contribution to the six NIST CSF 2.0 Core Functions. Some artifacts support more than one Function; they are listed under their primary alignment to avoid unnecessary duplication.
+
+### 1. Govern (GV)
+Establishes cybersecurity strategy, policy direction, roles, responsibilities, and oversight.
+
+- [Information Security Policy (CC-ISP-001)](CC-ISP-001-Information-Security-Policy.md) — Establishes enterprise information security governance, responsibilities, policy oversight, and baseline security expectations.
+- [Acceptable Use Policy (CC-AUP-001)](CC-AUP-001-Acceptable-Use-Policy.md) — Defines expected and prohibited use of Corvantis technology and information resources. Also supports Protect through user security responsibilities.
+
+### 2. Identify (ID)
+Develops an understanding of organizational assets, cybersecurity risks, and areas of exposure.
+
+- [Enterprise Cybersecurity Risk Register — Project Documentation](02-Enterprise-Risk-Register/README.md) — Documents six risk scenarios, risk assessments, owners, treatment decisions, and a supporting POA&M. The register also supports Govern through enterprise risk oversight and decision-making.
+
+### 3. Protect (PR)
+Establishes safeguards to manage cybersecurity risks and protect systems, identities, and information.
+
+- [Access Control Policy (CC-ACP-001)](CC-ACP-001-Access-Control-Policy.md) — Establishes identity and account management, authentication, least privilege, access reviews, and privileged access requirements.
+- [Data Classification Policy (CC-DCP-001)](CC-DCP-001-Data-Classification-Policy.md) — Establishes information classification levels and handling requirements for information at rest, in transit, and in use.
+- [Password and Authentication Policy (CC-PAP-001)](CC-PAP-001-Password-and-Authentication-Policy.md) — Establishes password, credential protection, MFA, and authentication monitoring requirements.
+
+### 4. Detect (DE)
+Supports the discovery and analysis of potential cybersecurity events.
+
+- [Incident Management Policy (CC-IMP-001)](CC-IMP-001-Incident-Management-Policy.md) — Establishes incident identification, reporting, initial assessment, and classification requirements.
+
+### 5. Respond (RS)
+Establishes how the organization manages and coordinates response to cybersecurity incidents.
+
+- [Incident Management Policy (CC-IMP-001)](CC-IMP-001-Incident-Management-Policy.md) — Defines incident escalation, response coordination, containment, investigation, remediation, and communications.
+
+### 6. Recover (RC)
+Supports restoration of affected systems and services and improvement following incidents.
+
+- [Incident Management Policy (CC-IMP-001)](CC-IMP-001-Incident-Management-Policy.md) — Establishes recovery activities, post-incident reviews, lessons learned, and corrective-action tracking.
+
 ## Project Workstreams
 
 ### 1. Information Security Policy Development
 **Status: Completed**
 
 Developed an enterprise Information Security Policy and five supporting policies to establish security governance, organizational responsibilities, and baseline security expectations.
-
-**Completed artifacts:**
-- [Information Security Policy (CC-ISP-001)](CC-ISP-001-Information-Security-Policy.md) — Version 1.0; effective date December 26, 2026.
-- [Acceptable Use Policy (CC-AUP-001)](CC-AUP-001-Acceptable-Use-Policy.md) — Version 1.0; effective date December 26, 2026.
-- [Access Control Policy (CC-ACP-001)](CC-ACP-001-Access-Control-Policy.md) — Version 1.0; effective date December 26, 2026.
-- [Incident Management Policy (CC-IMP-001)](CC-IMP-001-Incident-Management-Policy.md) — Version 1.0; effective date December 26, 2026.
-- [Data Classification Policy (CC-DCP-001)](CC-DCP-001-Data-Classification-Policy.md) — Version 1.0; effective date December 26, 2026.
-- [Password and Authentication Policy (CC-PAP-001)](CC-PAP-001-Password-and-Authentication-Policy.md) — Version 1.0; effective date December 26, 2026.
 
 **Workstream deliverables and scope:**
 - Established consistent policy ownership, approval, review, enforcement, exception, and document-control requirements.
@@ -29,9 +58,6 @@ Developed an enterprise Information Security Policy and five supporting policies
 **Status: Completed**
 
 Developed a risk register and supporting Plan of Action & Milestones (POA&M) to identify, assess, prioritize, assign, and track cybersecurity and operational risks affecting Corvantis.
-
-**Completed artifact:**
-- [Enterprise Cybersecurity Risk Register — Project Documentation](02-Enterprise-Risk-Register/README.md)
 
 **Workstream deliverables and scope:**
 - Documented six risk scenarios across three risk categories.
@@ -67,7 +93,7 @@ Translate a selected cybersecurity issue or risk into business terms to help exe
 
 The workstreams are connected: policy establishes governance expectations, the risk register documents organizational risks and treatment activities, the gap analysis identifies weaknesses in the cybersecurity program, and the executive business impact analysis translates cybersecurity concerns into business implications for leadership.
 
-Project artifacts and supporting documentation will be added as each workstream is completed.
+The NIST CSF Core Function organization above is a portfolio navigation and alignment view. It does not by itself demonstrate that Corvantis has fully implemented or achieved every outcome within a Function. The policies and risk register represent documented governance and risk-management artifacts; implementation evidence and control testing would be needed to assess operational effectiveness.
 
 ---
 
