@@ -3,133 +3,94 @@
 
 <img width="1774" height="887" alt="Corvantis Corporation Risk Overview" src="https://github.com/user-attachments/assets/f76037ac-0781-4562-81e1-12331b7ae9f2" />
 
-
-> **Portfolio notice:** Corvantis Corporation and this risk scenario are fictional. This analysis describes possible business consequences. It does not mean the server has been breached or that an incident has occurred.
+> **Portfolio notice:** Corvantis Corporation and this risk scenario are fictional. This analysis describes possible business consequences; it does not indicate that a security incident has occurred.
 
 ## 1. Executive Summary
 
-Corvantis has identified a high-priority risk involving a Windows application server that is running outdated security patches. These updates are important because they fix known weaknesses that attackers may otherwise use to access systems without permission.
+Corvantis has identified a high-priority risk involving a Windows application server that is running outdated security updates. These updates fix known weaknesses. Without them, an attacker may have an opportunity to access the server or disrupt the applications it supports.
 
-If someone takes advantage of these weaknesses, the impact could go beyond the server. Corvantis could lose access to important business applications, experience delays in its services, expose customer or company information, and face unexpected recovery costs. A serious incident could also lead to legal obligations, contract disputes, lost customers, and damage to the company's reputation.
+If the server is compromised, the consequences could reach across the business. Employees may lose access to important applications, customers may experience service interruptions, and company or customer information could be exposed. Corvantis could also face recovery expenses, lost business, legal responsibilities, contract disputes, and damage to its reputation.
 
-The risk register gives this issue a score of **20 — High**. The IT Infrastructure Manager is responsible for the risk, and the recorded response is to reduce it. The original target date was November 12, 2026, and the register still lists the item as In Progress. Because that date has passed, management should confirm whether the issue has been resolved or whether a new completion date is needed.
+The risk is rated **20 — High**. The IT Infrastructure Manager is responsible for addressing it. The risk register lists the status as In Progress and the original target date as November 12, 2026. That date has passed, so management should request a current status and, if necessary, a revised completion date.
 
-This risk matters to the wider Corvantis security program. The security policies set expectations for protecting systems and information. The risk register records the issue and assigns responsibility. The vendor assessment shows why outside providers must also meet security expectations. The incident management policy describes how Corvantis would respond if a security event occurred. Together, these efforts help the company prevent problems, limit their impact, and remain accountable.
-
-**Executive takeaway:** Outdated patches may create an opening for an attacker and expose Corvantis to business disruption, financial loss, legal and contractual issues, and reputational damage. Management should ensure the issue is addressed, confirm the current status, and require evidence that the risk has been reduced before considering it resolved.
+**Executive takeaway:** This is more than a routine technology issue. Leaving the server unprotected could put business operations, customer trust, and company finances at risk. Management should ensure the issue is resolved and that completion is confirmed before the risk is closed or downgraded.
 
 ## 2. Potential Business Impact
 
-### Operational impact
+### Business operations
 
-If the server becomes unavailable or cannot be trusted, employees may lose access to applications they need to do their jobs. Work may slow down or stop while IT investigates and restores service. If customers rely on the application, they may also experience delays or an interruption in service.
+If the server becomes unavailable, employees may not be able to use the applications they need to do their jobs. Work could slow down or stop, customer services could be delayed, and teams may need to use time-consuming workarounds while systems are restored.
 
-Possible effects include:
-- Employees being unable to complete normal business activities.
-- Delays in customer requests, transactions, or service delivery.
-- Work having to be completed manually until systems are restored.
-- Other departments being pulled away from their regular responsibilities to help manage the incident.
-- Missed customer commitments or service-level requirements.
+The impact could include:
+- Employees unable to complete their normal work.
+- Delays in customer requests, transactions, or services.
+- Missed customer commitments.
+- Time and resources diverted from normal business activities to resolve the incident.
 
-The actual level of disruption will depend on how important the application is, how many people rely on it, and how quickly service can be restored.
+### Customer and company information
 
-### Information and customer impact
+If the server provides access to customer, employee, or company information, an attacker may be able to view, copy, change, or delete it.
 
-If the server stores or provides access to customer, employee, or company information, an attacker may be able to view, copy, change, or delete that information.
+This could result in private information being exposed, business records being changed, customer complaints, and additional work to determine what happened. Corvantis may also need to contact affected customers or individuals if their information was involved.
 
-This could lead to:
-- Exposure of personal or confidential information.
-- Loss of trust from customers who provided information to Corvantis.
-- Additional work to determine what information was affected and whether it can be trusted.
-- Customer complaints, disputes, or requests for further security assurances.
-- Possible notification responsibilities if protected personal information is involved.
+### Financial consequences
 
-Corvantis has a Data Classification Policy that distinguishes Public, Internal, Confidential, and Restricted information. The company should confirm what type of information the application server handles so that the possible impact can be assessed accurately.
+A security incident could create costs well beyond fixing the server. Corvantis may need to pay for outside specialists, restore systems, investigate what happened, support customers, and spend employee time managing the incident.
 
-### Financial impact
+Other financial consequences could include lost business, delayed services, legal expenses, customer support, and payments required under customer contracts. The actual cost would depend on how serious the incident is and how many people, services, and customers are affected.
 
-A security incident could cost Corvantis money in several ways. The company may need to pay for outside specialists, restore systems, investigate what happened, support affected customers, and use employee time to manage the situation.
+### Legal and contractual responsibilities
 
-Potential costs include:
-- Emergency IT support and system restoration.
-- Outside security and investigation services.
-- Employee time spent responding to the incident instead of regular work.
-- Lost business or delayed customer services.
-- Legal advice and review of contractual obligations.
-- Customer notifications and support, if required.
-- Contractual payments or service credits, where agreements require them.
-- Possible claims, legal expenses, or other costs arising from the incident.
+If personal or customer information is exposed, Corvantis may have responsibilities under applicable state privacy and breach-notification laws. Depending on the information involved and the people affected, the company may be required to notify individuals or other parties.
 
-The final cost would depend on how serious the incident is, how long services are affected, what information is involved, and how many customers or employees are impacted.
+Customer and vendor agreements may also require Corvantis to protect information, report certain incidents, cooperate with investigations, or meet service commitments. Failing to meet those obligations could lead to disputes, additional costs, or lost business.
 
-### Legal and contractual impact
-
-A security incident does not automatically mean Corvantis has broken the law or will receive a fine. However, if personal information or customer data is affected, the company may have legal or contractual responsibilities.
-
-For example:
-
-- **State privacy and breach-notification laws:** All U.S. states have laws that may require organizations to notify affected individuals or other parties when certain types of personal information are exposed. The specific requirements and deadlines depend on the information involved and the states connected to the affected individuals.
-- **Customer contracts:** Agreements may require Corvantis to protect customer information, report certain incidents, cooperate with investigations, or meet service commitments. Failure to meet those terms could lead to disputes, additional costs, or loss of business.
-- **Vendor agreements:** If an outside provider supports or hosts the affected application, its agreement with Corvantis may affect who must respond, provide information, or notify the other party.
-- **SOC 2 and customer assurance:** SOC 2 is not a law, but customers may rely on SOC 2 reports when deciding whether to trust a service provider. A serious incident or weak security practices could lead to additional questions, closer review, and reduced customer confidence.
-- **Other legal requirements:** Any additional requirements would depend on the actual services Corvantis provides and the type of information it handles. The company should not assume that regulations such as HIPAA or PCI DSS apply unless its business activities and data bring it within their scope.
-
-If an incident occurs, Corvantis should involve legal counsel to determine which laws, contracts, and notification requirements apply. The company should not assume that every possible law or penalty applies to this scenario.
+Some customers may also ask for additional security reviews or assurance about Corvantis's safeguards, including its SOC 2-related controls. The exact legal and contractual requirements would depend on the incident and the agreements in place.
 
 ### Reputation and customer trust
 
-Customers expect Corvantis to protect the information and services they rely on. If a security incident becomes public, customers and business partners may question whether the company is managing its systems responsibly.
+Customers expect Corvantis to protect the information and services they rely on. If a security incident becomes public, customers and business partners may question whether Corvantis can protect their information and keep services dependable.
 
-Possible effects include:
-- Customers losing confidence in Corvantis's ability to protect their information.
-- Existing customers reconsidering or ending business relationships.
-- Prospective customers choosing another provider.
-- More detailed security reviews before customers agree to work with Corvantis.
-- Negative public attention and damage to the company's reputation.
-
-Even after systems are restored, Corvantis may need time and effort to rebuild customer confidence. The company may have to show that the problem was addressed and that steps were taken to prevent a similar incident.
+The company could lose existing customers, have difficulty winning new business, face more demanding customer reviews, or experience negative public attention. Rebuilding trust can take considerably longer than restoring the affected technology.
 
 ## 3. Potential Financial Impact
 
-The exact financial impact cannot be calculated from the current risk register because Corvantis has not provided actual revenue, employee costs, application usage, customer numbers, recovery expenses, or contract terms.
+The exact cost of an incident cannot be known from the current risk information. Corvantis does not have confirmed figures for employee downtime, customer impact, lost business, or recovery expenses. The scenarios below are examples to show how costs could increase as an incident becomes more serious. They are **illustrative estimates, not actual company figures or predictions**.
 
-The following examples show how costs could grow depending on the scale of an incident. These are **illustrative assumptions for the portfolio**, not actual Corvantis financial figures or predictions.
-
-For this example, employee downtime is estimated at $50 per employee per hour. This is an assumed cost used to demonstrate the calculation.
+The employee downtime estimate assumes a cost of $50 per employee for each hour affected.
 
 <img width="1774" height="887" alt="Corvantis Financial Impact Scenarios" src="https://github.com/user-attachments/assets/d05d0423-30be-47d9-9085-decbfdd95066" />
 
+The examples show estimated costs of:
 
-These totals do not include every possible expense. They exclude potential lost sales, customer support, customer notification, contractual payments, lawsuits, regulatory penalties, or long-term customer loss. Depending on what happens, the final cost could be higher or lower.
+- **Limited disruption:** $65,000
+- **Significant incident:** $290,000
+- **Severe incident:** $1,150,000
 
-### How to understand the numbers
+These estimates include employee downtime, outside response and investigation, system restoration, and legal and compliance support. They do not include every possible cost, such as lost sales, customer notification, contractual payments, lawsuits, or long-term customer loss. Actual costs could therefore be higher or lower.
 
-- A **limited disruption** could involve a short interruption affecting a smaller group of employees, with relatively straightforward recovery.
-- A **significant incident** could affect more employees, require outside assistance, and take longer to investigate and restore.
-- A **severe incident** could involve a major service interruption, extensive recovery work, legal review, and a larger impact on customers and business operations.
+**Financial takeaway:** Addressing the issue now requires time and resources, but leaving it unresolved could expose Corvantis to much larger and less predictable costs. Preventing an incident is generally more manageable than paying to recover from one.
 
-The figures are not probabilities and do not mean Corvantis is expected to lose these amounts. They demonstrate that the cost of a security incident can include much more than fixing the server.
+## 4. What Management Needs to Decide
 
-**Financial takeaway:** Addressing the patching issue requires planned time and resources. Leaving the risk unresolved could expose Corvantis to larger and less predictable costs if an incident occurs. Management should compare the cost of addressing the issue now with the potential business cost of dealing with a serious incident later.
+Management does not need to make the technical changes. Its responsibility is to ensure that the risk has an owner, that progress is reported, and that the business is not left exposed without an informed decision.
 
-## 4. What Management Needs to Understand and Decide
+Management should:
 
-Management does not need to make the technical changes to the server. It does need to make sure the risk is being managed and that someone is accountable for resolving it.
-
-The key points for management are:
-
-1. **Recognize the business risk.** This is not just an IT maintenance issue. It could affect business services, customer information, finances, legal responsibilities, and the company's reputation.
-2. **Confirm the current status.** The original November 12, 2026 target date has passed. The IT Infrastructure Manager should confirm whether the issue has been resolved or provide an updated completion date.
-3. **Require accountability.** The assigned risk owner should report progress and explain any delay that leaves the business exposed.
-4. **Understand the possible business impact.** Corvantis should confirm which business activities, customers, and information depend on the application server so that management understands what could be affected.
-5. **Require proof before closing the risk.** The risk should not be considered resolved simply because work was planned or started. The company should receive confirmation that the problem has been addressed and reviewed.
-6. **Make an informed decision about remaining risk.** If the issue cannot be resolved immediately, management should understand the reason, the possible consequences, and the temporary steps being taken to reduce exposure.
+1. **Confirm the current status.** The original November 12, 2026 target date has passed. The IT Infrastructure Manager should report whether the issue has been resolved and provide a new completion date if it has not.
+2. **Keep responsibility clear.** The IT Infrastructure Manager should remain accountable for reporting progress and explaining delays.
+3. **Understand what could be affected.** Confirm which business activities, customers, and information rely on the server.
+4. **Require confirmation before closing the risk.** Work being planned or underway is not the same as the issue being resolved. Management should receive confirmation that the updates have been applied and the server has been checked.
+5. **Review any remaining exposure.** If the issue cannot be resolved promptly, management should understand the reason, the possible business consequences, and the steps being taken to reduce the risk in the meantime.
 
 ### Final Recommendation
 
 <img width="1774" height="887" alt="Corvantis Risk Recommendation Infographic" src="https://github.com/user-attachments/assets/b44de706-8f37-4d66-9df2-34c294e135dd" />
 
+RISK-005 should remain a **High** priority until Corvantis confirms that the outdated security updates have been addressed and the server is appropriately protected. Management should continue to oversee the issue until there is sufficient confirmation to support closing it or changing its rating.
+
+**The cost of preventing a security problem is more predictable than the cost of recovering from one.** Addressing this risk helps protect Corvantis's operations, customers, finances, and reputation.
 
 ---
 
-*This executive analysis is an educational portfolio document for a fictional organization. Financial figures are illustrative assumptions only. Legal and contractual obligations depend on the actual facts, applicable laws, and agreements.*
+*This executive analysis is an educational portfolio document for a fictional organization. Financial figures are illustrative estimates. Legal and contractual responsibilities depend on the facts of an incident and the agreements and laws that apply.*
