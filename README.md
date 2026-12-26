@@ -8,7 +8,7 @@ Through practical security assessments and risk management projects, I translate
 
 My focus is helping organizations establish effective security governance, manage cybersecurity risk, and maintain security controls that protect business operations and critical information assets.
 
-## 🏢 Corvantis Information Security Management Program
+## 🏢 Corvantis Corp. Information Sec. Management Program
 
 - **[Information Security Policy Development](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/README.md#1-information-security-policy-development)**
 - **[Enterprise Cybersecurity Risk Register](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/02-Enterprise-Risk-Register/README.md)**
