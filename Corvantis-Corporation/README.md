@@ -7,22 +7,23 @@ This project explores how an organization can establish and improve its cybersec
 ## Project Workstreams
 
 ### 1. Information Security Policy Development
-**Status: In Progress**
+**Status: Completed**
 
-Develop an enterprise Information Security Policy and supporting policies that establish security governance, organizational responsibilities, and baseline security expectations.
+Developed an enterprise Information Security Policy and five supporting policies to establish security governance, organizational responsibilities, and baseline security expectations.
 
 **Completed artifacts:**
 - [Information Security Policy (CC-ISP-001)](CC-ISP-001-Information-Security-Policy.md) — Version 1.0; effective date December 26, 2026.
 - [Acceptable Use Policy (CC-AUP-001)](CC-AUP-001-Acceptable-Use-Policy.md) — Version 1.0; effective date December 26, 2026.
+- [Access Control Policy (CC-ACP-001)](CC-ACP-001-Access-Control-Policy.md) — Version 1.0; effective date December 26, 2026.
 - [Incident Management Policy (CC-IMP-001)](CC-IMP-001-Incident-Management-Policy.md) — Version 1.0; effective date December 26, 2026.
+- [Data Classification Policy (CC-DCP-001)](CC-DCP-001-Data-Classification-Policy.md) — Version 1.0; effective date December 26, 2026.
+- [Password and Authentication Policy (CC-PAP-001)](CC-PAP-001-Password-and-Authentication-Policy.md) — Version 1.0; effective date December 26, 2026.
 
-**Workstream activities:**
-- Establish policy ownership, approval, review, and enforcement requirements.
-- Define security responsibilities across the organization.
-- Develop supporting policies for access control, data classification, and authentication.
-- Use NIST CSF 2.0 to guide policy development.
-
-The workstream remains in progress while additional supporting policies are developed.
+**Workstream deliverables and scope:**
+- Established consistent policy ownership, approval, review, enforcement, exception, and document-control requirements.
+- Defined security responsibilities across the organization.
+- Established baseline requirements for acceptable technology use, identity and access management, incident management, information classification, and authentication.
+- Mapped each policy to selected NIST CSF 2.0 outcomes to demonstrate framework alignment.
 
 ### 2. Enterprise Cybersecurity Risk Register
 **Status: Completed**
@@ -70,4 +71,4 @@ Project artifacts and supporting documentation will be added as each workstream 
 
 ---
 
-*Note: Corvantis Corporation is fictional. The project is for educational and portfolio demonstration purposes.*
+*Note: Corvantis Corporation is fictional. The project is for educational and portfolio demonstration purposes. Policy status and effective dates are illustrative portfolio designations and do not represent approval by an actual organization.*
