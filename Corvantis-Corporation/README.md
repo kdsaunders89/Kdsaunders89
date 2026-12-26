@@ -37,9 +37,7 @@ Evaluate Corvantis's cybersecurity posture against selected NIST CSF 2.0 outcome
 - Prioritize recommendations and develop an improvement roadmap.
 
 ### 4. Vulnerability Assessment & Executive Business Impact Analysis
-**Status: In Progress**
-
-**Project repository:** [Vulnerability Management Program Implementation](https://github.com/kdsaunders89/Vulnerability-Management)
+**Status: Planned**
 
 Analyze one selected vulnerability and translate its technical significance into business risk for executive leadership.
 
