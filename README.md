@@ -1,26 +1,26 @@
 # <a href="https://www.linkedin.com/in/kevsaunders/">Kevon Saunders</a>'s IT and Cybersecurity Project Portfolio 🔐
 
-I'm an IT professional with 10+ years of experience supporting secure enterprise and federal environments, with a growing focus on Cybersecurity Risk Management, Threat Intelligence, and Information Security.
+I'm an IT and Cybersecurity professional with 10+ years of experience supporting secure enterprise and federal environments, specializing in Governance, Risk, and Compliance (GRC), Cybersecurity Risk Management, and Information Security.
 
-Through hands-on projects, I explore how cyber threats translate into organizational and business risk, using industry frameworks such as NIST CSF 2.0, RMF, NIST SP 800-53, and MITRE ATT&CK to investigate threats, assess vulnerabilities, evaluate security controls, and identify risk mitigation strategies.
+My experience includes evaluating security risks, assessing technical vulnerabilities, analyzing threat intelligence, supporting security control implementation, and aligning organizational security practices with established frameworks and standards. I apply NIST CSF 2.0, NIST Risk Management Framework (RMF), NIST SP 800-53, ISO 27001, and MITRE ATT&CK to assess security posture, identify control gaps, evaluate risk exposure, and develop actionable risk mitigation strategies.
 
-My goal is to bridge the gap between technical cybersecurity and business risk management.
+Through practical security assessments and risk management projects, I translate technical findings into business-level risk considerations, strengthen security control visibility, and support informed decisions around risk ownership, remediation, and compliance.
+
+My focus is helping organizations establish effective security governance, manage cybersecurity risk, and maintain security controls that protect business operations and critical information assets.
+
+
+## 🏢 Enterprise Cybersecurity Governance & Risk Management
+
+- **[Corvantis Corporation — Enterprise Cybersecurity Governance & Risk Management Project](https://github.com/kdsaunders89/Kdsaunders89/tree/main/Corvantis-Corporation)**
 
 ## ⚠️ Vulnerability Management
 
 - **[Vulnerability Management Program Implementation](https://github.com/kdsaunders89/Vulnerability-Management)**
 
-## 🚨 Threat Hunting & Security Operations
-
-- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/kdsaunders89/Threat-Hunting-Simulation)**
-
 ## 🕵️ Cyber Threat Intelligence & MITRE ATT&CK
 
 - **[AppleJeus Cyber Threat Intelligence Report](https://github.com/kdsaunders89/AppleJeus-Threat-Intelligence-Report)**
 
-## 🏢 Enterprise Cybersecurity Governance & Risk Management
-
-- **[Corvantis Corporation — Enterprise Cybersecurity Governance & Risk Management Project](https://github.com/kdsaunders89/Kdsaunders89/tree/main/Corvantis-Corporation)**
 
 <hr/>
 
