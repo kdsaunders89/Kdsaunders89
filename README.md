@@ -10,10 +10,10 @@ My focus is helping organizations establish effective security governance, manag
 
 ## 🏢 Corvantis Information Security Management Program
 
-1. **[Information Security Policy Development](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/README.md#1-information-security-policy-development)**
-2. **[Enterprise Cybersecurity Risk Register](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/02-Enterprise-Risk-Register/README.md)**
-3. **[Cybersecurity Gap Analysis](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/README.md#3-cybersecurity-gap-analysis)**
-4. **[Vulnerability Assessment & Executive Business Impact Analysis](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/README.md#4-vulnerability-assessment--executive-business-impact-analysis)**
+- **[Information Security Policy Development](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/README.md#1-information-security-policy-development)**
+- **[Enterprise Cybersecurity Risk Register](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/02-Enterprise-Risk-Register/README.md)**
+- **[Cybersecurity Gap Analysis](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/README.md#3-cybersecurity-gap-analysis)**
+- **[Vulnerability Assessment & Executive Business Impact Analysis](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/README.md#4-vulnerability-assessment--executive-business-impact-analysis)**
 
 ## ⚠️ Vulnerability Management
 
