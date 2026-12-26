@@ -1,14 +1,7 @@
-# Corvantis Corporation — Enterprise Cybersecurity Governance & Risk Management
+<img width="1774" height="887" alt="Corvantis Cybersecurity Governance Dashboard" src="https://github.com/user-attachments/assets/ccf02658-5497-44b8-9c39-270c7691bedf" />
 
-Corvantis Corporation is a fictional enterprise technology and IT services company created to demonstrate how an organization can structure and improve its cybersecurity program using NIST CSF 2.0, NIST SP 800-37 Rev. 2 (Risk Management Framework), NIST SP 800-53, and related risk-management practices.
-
-The project brings together connected cybersecurity activities: security policies establish governance and protection requirements; the enterprise risk register identifies, assesses, and tracks risks; incident management supports detection, response, and recovery; and a focused third-party vendor assessment demonstrates how Corvantis evaluates external security controls before onboarding a provider. Together, these artifacts show how an organization can govern cybersecurity, understand its risk, establish safeguards, and manage security incidents.
-
-The sections below organize the available artifacts by their primary alignment to the six NIST CSF 2.0 Core Functions. This is a navigation and alignment structure, not a claim that Corvantis has fully implemented every CSF outcome or completed every RMF activity. Operational effectiveness would require implementation evidence and control assessment.
 
 ## Completed Artifacts Organized by NIST CSF 2.0 Core Function
-
-The following structure organizes completed Corvantis artifacts by their primary contribution to the six NIST CSF 2.0 Core Functions. Some artifacts support more than one Function; they are listed under their primary alignment to avoid unnecessary duplication.
 
 ### 1. Govern (GV)
 Establishes cybersecurity strategy, policy direction, roles, responsibilities, and oversight.
