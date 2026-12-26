@@ -20,9 +20,13 @@ Develops an understanding of Corvantis's assets, systems, information, and cyber
 - [Prepare](02-Enterprise-Risk-Register/01-Prepare.md) — Establishes organizational context, risk priorities, technology environment, and risk-management responsibilities. This page records selected preparation information and identifies additional RMF preparation work still needed.
 - [Categorize](02-Enterprise-Risk-Register/02-Categorize.md) — Documents the six identified risk scenarios and explains the system and information categorization work required to determine potential impact to confidentiality, integrity, and availability.
 
-The [Enterprise Cybersecurity Risk Register and POA&M](02-Enterprise-Risk-Register/README.md) remains the consolidated source for the six risk scenarios, likelihood and impact assessments, treatment decisions, owners, and corrective-action tracking.
+The [Enterprise Cybersecurity Risk Register and POA&M](02-Enterprise-Risk-Register/README.md) brings the risk information together in one place. It records the six risk scenarios, likelihood and impact assessments, treatment decisions, assigned owners, and corrective-action tracking. The Prepare and Categorize pages provide the background needed to understand Corvantis's environment, identify its risks, and consider the potential impact on its systems and information.
 
-**RMF alignment note:** Prepare and Categorize are two of the seven NIST RMF steps. The remaining steps—Select, Implement, Assess, Authorize, and Monitor—span control selection, implementation, assessment, authorization, and ongoing oversight. They should be documented as separate RMF lifecycle activities rather than presented as components of the NIST CSF Identify Function. The existing 1–5 enterprise risk scores are not FIPS 199 security categorizations.
+**How this connects to the full NIST RMF:** Only Prepare and Categorize are shown here because this section focuses on understanding Corvantis and its risks. The other five RMF steps are Select, Implement, Assess, Authorize, and Monitor. They are addressed in the corresponding parts of the Corvantis security program: selecting security controls, putting those controls into place, checking that they work, making decisions about whether systems can operate with the remaining risk, and continuously monitoring security.
+
+Together, the seven RMF steps provide a complete process for managing security risk throughout a system's lifecycle. The Prepare and Categorize documents and the consolidated risk register establish the starting information; the remaining RMF activities use that information to select, implement, assess, authorize, and monitor protections.
+
+**Scoring note:** The risk register's 1–5 scores measure the likelihood and potential impact of each risk. They are not FIPS 199 security categorizations, which use Low, Moderate, or High impact levels for confidentiality, integrity, and availability.
  
 ### 3. Protect (PR)
 Establishes safeguards to manage cybersecurity risks and protect systems, identities, and information.
