@@ -1,19 +1,8 @@
 # Executive Business Impact Analysis — RISK-005
 ## Outdated Security Patches on a Windows Application Server
 
-| Document detail | Information |
-|---|---|
-| Organization | Corvantis Corporation (fictional) |
-| Risk ID | RISK-005 |
-| Risk category | Security |
-| Affected asset | Windows application server |
-| Risk owner | IT Infrastructure Manager |
-| Likelihood | 4 — High |
-| Business impact rating | 5 — Severe |
-| Risk score | 20 — High |
-| Risk response | Mitigate |
-| Recorded status | In Progress |
-| Original target date | November 12, 2026 — requires owner confirmation |
+<img width="1774" height="887" alt="Corvantis Corporation Risk Overview" src="https://github.com/user-attachments/assets/f76037ac-0781-4562-81e1-12331b7ae9f2" />
+
 
 > **Portfolio notice:** Corvantis Corporation and this risk scenario are fictional. This analysis describes possible business consequences. It does not mean the server has been breached or that an incident has occurred.
 
@@ -108,15 +97,8 @@ The following examples show how costs could grow depending on the scale of an in
 
 For this example, employee downtime is estimated at $50 per employee per hour. This is an assumed cost used to demonstrate the calculation.
 
-| Example cost | Limited disruption | Significant incident | Severe incident |
-|---|---:|---:|---:|
-| Employees affected | 100 | 250 | 500 |
-| Time affected | 4 hours | 8 hours | 24 hours |
-| Estimated employee downtime | $20,000 | $100,000 | $600,000 |
-| Outside response and investigation | $25,000 | $100,000 | $300,000 |
-| System restoration | $10,000 | $50,000 | $100,000 |
-| Legal and compliance support | $10,000 | $40,000 | $150,000 |
-| **Illustrative total** | **$65,000** | **$290,000** | **$1,150,000** |
+<img width="1774" height="887" alt="Corvantis Financial Impact Scenarios" src="https://github.com/user-attachments/assets/d05d0423-30be-47d9-9085-decbfdd95066" />
+
 
 These totals do not include every possible expense. They exclude potential lost sales, customer support, customer notification, contractual payments, lawsuits, regulatory penalties, or long-term customer loss. Depending on what happens, the final cost could be higher or lower.
 
@@ -145,9 +127,8 @@ The key points for management are:
 
 ### Final Recommendation
 
-RISK-005 should remain a **High** priority until Corvantis confirms that the outdated patches have been addressed and that the server is appropriately protected. The IT Infrastructure Manager should provide an updated status and completion date. Management should continue to oversee the issue until there is enough evidence to support closing or changing the risk rating.
+<img width="1774" height="887" alt="Corvantis Risk Recommendation Infographic" src="https://github.com/user-attachments/assets/b44de706-8f37-4d66-9df2-34c294e135dd" />
 
-The main message is that **the cost of preventing a security problem is more predictable than the cost of recovering from one.** Addressing this risk helps protect Corvantis's operations, customers, finances, legal position, and reputation.
 
 ---
 
