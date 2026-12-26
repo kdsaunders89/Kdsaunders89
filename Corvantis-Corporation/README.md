@@ -14,14 +14,15 @@ Develop an enterprise Information Security Policy and supporting policies that e
 **Completed artifacts:**
 - [Information Security Policy (CC-ISP-001)](CC-ISP-001-Information-Security-Policy.md) — Version 1.0; effective date December 26, 2026.
 - [Acceptable Use Policy (CC-AUP-001)](CC-AUP-001-Acceptable-Use-Policy.md) — Version 1.0; effective date December 26, 2026.
+- [Incident Management Policy (CC-IMP-001)](CC-IMP-001-Incident-Management-Policy.md) — Version 1.0; effective date December 26, 2026.
 
 **Workstream activities:**
 - Establish policy ownership, approval, review, and enforcement requirements.
 - Define security responsibilities across the organization.
-- Develop supporting policies for access control, incident response, data classification, and authentication.
+- Develop supporting policies for access control, data classification, and authentication.
 - Use NIST CSF 2.0 to guide policy development.
 
-The workstream remains in progress while supporting policies are developed.
+The workstream remains in progress while additional supporting policies are developed.
 
 ### 2. Enterprise Cybersecurity Risk Register
 **Status: Completed**
