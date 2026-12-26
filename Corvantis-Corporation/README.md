@@ -15,17 +15,15 @@ Establishes cybersecurity strategy, policy direction, roles, responsibilities, a
 - [Acceptable Use Policy (CC-AUP-001)](CC-AUP-001-Acceptable-Use-Policy.md) — Defines expected and prohibited use of Corvantis technology and information resources. Also supports Protect through user security responsibilities.
 
 ### 2. Identify (ID)
-Develops an understanding of organizational assets, cybersecurity risks, and areas of exposure. The risk assessment is divided into six linked components, each with a distinct purpose and destination:
+Develops an understanding of Corvantis's assets, systems, information, and cybersecurity risks. The following documentation uses the relevant terminology from NIST SP 800-37 Rev. 2 for the RMF activities that most directly support this understanding:
 
-- [Risk Identification](02-Enterprise-Risk-Register/01-Risk-Identification.md) — Defines the six cybersecurity, third-party, and operational risk scenarios and their potential business consequences.
-- [Risk Analysis and Scoring](02-Enterprise-Risk-Register/02-Risk-Analysis-and-Scoring.md) — Explains the likelihood and impact scales, scoring formula, risk thresholds, and inherent risk ratings.
-- [Risk Treatment and Response](02-Enterprise-Risk-Register/03-Risk-Treatment-and-Response.md) — Documents each risk response strategy and the planned actions to address the exposure.
-- [Risk Ownership and Accountability](02-Enterprise-Risk-Register/04-Risk-Ownership-and-Accountability.md) — Identifies assigned risk owners and defines their accountability for treatment and oversight.
-- [Risk Monitoring and Tracking](02-Enterprise-Risk-Register/05-Risk-Monitoring-and-Tracking.md) — Tracks risk status, original target dates, review expectations, and remediation evidence.
-- [Enterprise Risk Profile](02-Enterprise-Risk-Register/06-Enterprise-Risk-Profile.md) — Summarizes the overall risk distribution, categories, treatment position, and management priorities.
+- [Prepare](02-Enterprise-Risk-Register/01-Prepare.md) — Establishes organizational context, risk priorities, technology environment, and risk-management responsibilities. This page records selected preparation information and identifies additional RMF preparation work still needed.
+- [Categorize](02-Enterprise-Risk-Register/02-Categorize.md) — Documents the six identified risk scenarios and explains the system and information categorization work required to determine potential impact to confidentiality, integrity, and availability.
 
-The six components are consolidated in the [Enterprise Cybersecurity Risk Register and POA&M project documentation](02-Enterprise-Risk-Register/README.md), which provides the overall workstream overview and supporting register/POA&M context. The risk register also supports Govern through enterprise risk oversight and decision-making.
+The [Enterprise Cybersecurity Risk Register and POA&M](02-Enterprise-Risk-Register/README.md) remains the consolidated source for the six risk scenarios, likelihood and impact assessments, treatment decisions, owners, and corrective-action tracking.
 
+**RMF alignment note:** Prepare and Categorize are two of the seven NIST RMF steps. The remaining steps—Select, Implement, Assess, Authorize, and Monitor—span control selection, implementation, assessment, authorization, and ongoing oversight. They should be documented as separate RMF lifecycle activities rather than presented as components of the NIST CSF Identify Function. The existing 1–5 enterprise risk scores are not FIPS 199 security categorizations.
+ 
 ### 3. Protect (PR)
 Establishes safeguards to manage cybersecurity risks and protect systems, identities, and information.
 
