@@ -24,14 +24,21 @@ Develop an enterprise Information Security Policy and supporting policies that e
 The workstream remains in progress while supporting policies are developed.
 
 ### 2. Enterprise Cybersecurity Risk Register
-**Status: Planned**
+**Status: Completed**
 
-Identify, assess, prioritize, and document cybersecurity risks that could affect Corvantis's business operations and information assets.
+Developed a risk register and supporting Plan of Action & Milestones (POA&M) to identify, assess, prioritize, assign, and track cybersecurity and operational risks affecting Corvantis.
 
-- Identify critical assets, threats, and vulnerabilities.
-- Evaluate risk likelihood and business impact.
-- Assign risk owners and document risk responses.
-- Track mitigation activities and residual risk.
+**Completed artifact:**
+- [Enterprise Cybersecurity Risk Register — Project Documentation](02-Enterprise-Risk-Register/README.md)
+
+**Workstream deliverables and scope:**
+- Documented six risk scenarios across three risk categories.
+- Assessed likelihood and impact using a 1–5 scoring scale and calculated inherent and residual risk.
+- Recorded existing controls, response strategies, treatment plans, risk owners, target dates, and review information.
+- Created a POA&M with six linked corrective actions, responsible parties, milestones, target dates, statuses, and evidence expectations.
+- Documented risk scoring criteria and summarized the current risk profile.
+
+**Current treatment position:** Four risks are recorded as In Progress and two as Open. Five have a Mitigate response and one has an Accept response. Completion of the risk-register workstream means the assessment and tracking artifacts have been developed; it does not mean all remediation actions are closed.
 
 ### 3. Cybersecurity Gap Analysis
 **Status: Planned**
@@ -56,7 +63,7 @@ Analyze one selected vulnerability and translate its technical significance into
 
 ## Project Approach
 
-The workstreams are connected: policy establishes governance expectations, the risk register documents organizational risks, the gap analysis identifies weaknesses in the cybersecurity program, and the vulnerability assessment translates a technical issue into business impact.
+The workstreams are connected: policy establishes governance expectations, the risk register documents organizational risks and treatment activities, the gap analysis identifies weaknesses in the cybersecurity program, and the vulnerability assessment translates a technical issue into business impact.
 
 Project artifacts and supporting documentation will be added as each workstream is completed.
 
