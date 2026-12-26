@@ -79,4 +79,3 @@ The workbook is organized into three worksheets:
 
 This is Workstream 2 of the Corvantis Information Security Management Program. It demonstrates how an organization can turn identified cybersecurity and operational concerns into prioritized, owned, and trackable risk-treatment activities.
 
-[**View or download the Corvantis Enterprise Risk Register workbook (.xlsx)**](./Corvantis-Enterprise-Risk-Register.xlsx)
