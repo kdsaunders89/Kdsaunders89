@@ -3,39 +3,7 @@
 ## Purpose
 This profile summarizes the six risk entries in the Corvantis Enterprise Cybersecurity Risk Register. It highlights the concentration of risk, the business areas represented, current treatment progress, and issues requiring management follow-up.
 
-## Risk Level Distribution
-
-The risk levels below are based on the likelihood and impact scores shown for each individual risk in the register.
-
-| Risk level | Number of risks | Risk IDs |
-|---|---:|---|
-| High | 4 | RISK-001, RISK-004, RISK-005, RISK-006 |
-| Medium | 1 | RISK-002 |
-| Low | 1 | RISK-003 |
-| **Total** | **6** | |
-
-Four of the six scenarios are rated High. Their scores are 20, 20, 20, and 15. RISK-002 is rated Medium with a score of 8, and RISK-003 is rated Low with a score of 3.
-
-## Risk Distribution by Category
-
-| Category | Number of risks | Risk IDs |
-|---|---:|---|
-| Security | 4 | RISK-001, RISK-004, RISK-005, RISK-006 |
-| Third-Party | 1 | RISK-002 |
-| Operational | 1 | RISK-003 |
-| **Total** | **6** | |
-
-The register is primarily focused on security risks. These include an unpatched internet-facing server, outdated software on a database server containing customer data, outdated patches on a Windows application server, and incomplete MFA coverage. The other two scenarios address continuity of a critical software-support vendor and possible disruption from an aging office Wi-Fi router.
-
-## Treatment Status
-
-| Status | Number of risks | Risk IDs |
-|---|---:|---|
-| In Progress | 4 | RISK-001, RISK-004, RISK-005, RISK-006 |
-| Open | 2 | RISK-002, RISK-003 |
-| **Total** | **6** | |
-
-The four In Progress items are the four High-rated security risks. The two Open items are the Medium third-party dependency and the Low operational router risk. Status indicates where the recorded treatment activity stands; it does not by itself demonstrate that a control is effective or that a risk has been reduced.
+<img width="1752" height="897" alt="Corvantis Enterprise Risk Profile Dashboard" src="https://github.com/user-attachments/assets/45b12646-6d0c-45ee-8afe-91f40fe19931" />
 
 ## Management Takeaway
 
