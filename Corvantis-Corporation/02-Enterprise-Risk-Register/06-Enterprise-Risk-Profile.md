@@ -3,9 +3,9 @@
 ## Purpose
 Summarize the risk information visible in the current Corvantis Enterprise Cybersecurity Risk Register and support prioritization and oversight.
 
-## Inherent Risk Distribution
+## Risk Level Distribution
 
-The six individual risk rows show the following distribution:
+The six individual risk rows show the following risk-level distribution based on their displayed likelihood, impact, and risk score:
 
 | Risk level | Number of risks |
 |---|---:|
@@ -32,7 +32,7 @@ The six individual risk rows show the following distribution:
 | **Total** | **6** |
 
 ## Management Takeaway
-Four of the six listed scenarios have High inherent risk ratings and should receive priority attention. The remaining scenarios consist of one Medium third-party risk and one Low operational risk. Four actions are marked In Progress, while two remain Open. Risk owners should continue tracking treatment activities and update the register when status or assessment information changes.
+Four of the six listed scenarios have High risk ratings and should receive priority attention. The remaining scenarios consist of one Medium third-party risk and one Low operational risk. Four actions are marked In Progress, while two remain Open. Risk owners should continue tracking treatment activities and update the register when status or assessment information changes.
 
 ## Data Quality Note
 The summary graphic embedded in the supplied register image displays four High, two Medium, and one Low, which totals seven risks. This conflicts with the six individual risk rows. Those rows show four High (RISK-001, RISK-004, RISK-005, and RISK-006), one Medium (RISK-002), and one Low (RISK-003). This profile uses the six individual rows as the source of truth. The summary graphic should be corrected to show **4 High, 1 Medium, and 1 Low**.
