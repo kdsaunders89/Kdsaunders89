@@ -14,7 +14,7 @@ My focus is helping organizations establish effective security governance, manag
 - **[Enterprise Cybersecurity Risk Register](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/02-Enterprise-Risk-Register/README.md)**
 - **[Cybersecurity Gap Analysis](https://github.com/kdsaunders89/Kdsaunders89/tree/main/Corvantis-Corporation/03-Third-Party-Vendor-Assessment)**
 - **[Executive Business Impact Analysis](https://github.com/kdsaunders89/Kdsaunders89/tree/main/Corvantis-Corporation/04-Executive-Business-Impact-Analysis)**
-- **[Enterprise Candidate Fraud Risk Management Framework](https://github.com/kdsaunders89/Kdsaunders89/tree/main/Corvantis-Corporation/05-Candidate-Fraud-Risk-Management)** — Project charter defining governance, candidate fraud risk assessment, six proposed security policies, framework mapping, control assessment methodology, executive metrics, and incident response tabletop planning. *(Proposed portfolio framework; fictional organization.)*
+- **[Enterprise Candidate Fraud Risk Management Framework](https://github.com/kdsaunders89/Kdsaunders89/tree/main/Corvantis-Corporation/05-Candidate-Fraud-Risk-Management)** 
 
 ## ⚠️ Vulnerability Management
 
