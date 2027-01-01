@@ -14,6 +14,7 @@ My focus is helping organizations establish effective security governance, manag
 - **[Enterprise Cybersecurity Risk Register](https://github.com/kdsaunders89/Kdsaunders89/blob/main/Corvantis-Corporation/02-Enterprise-Risk-Register/README.md)**
 - **[Cybersecurity Gap Analysis](https://github.com/kdsaunders89/Kdsaunders89/tree/main/Corvantis-Corporation/03-Third-Party-Vendor-Assessment)**
 - **[Executive Business Impact Analysis](https://github.com/kdsaunders89/Kdsaunders89/tree/main/Corvantis-Corporation/04-Executive-Business-Impact-Analysis)**
+- **[Enterprise Candidate Fraud Risk Management Framework](https://github.com/kdsaunders89/Kdsaunders89/tree/main/Corvantis-Corporation/05-Candidate-Fraud-Risk-Management)** — Project charter defining governance, candidate fraud risk assessment, six proposed security policies, framework mapping, control assessment methodology, executive metrics, and incident response tabletop planning. *(Proposed portfolio framework; fictional organization.)*
 
 ## ⚠️ Vulnerability Management
 
@@ -25,17 +26,12 @@ My focus is helping organizations establish effective security governance, manag
 
 ## 🤳 Connect With Me
 
-[<img align="left" alt="___________ | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="___________ | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="___________ | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="___________ | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+[<img align="left" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
+[<img align="left" alt="Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
+[<img align="left" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img align="left" alt="Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
 
 [twitter]: https://twitter.com/___________
 [youtube]: https://www.youtube.com/c/___________
 [instagram]: https://www.instagram.com/___________
 [linkedin]: https://linkedin.com/in/kevsaunders
-
-<!--
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/2f41c7cd-5ea8-4475-b451-a37161b6c3fb"> 
-<img width="35" alt="image" src="https://github.com/user-attachments/assets/77649969-9910-4994-8b96-74a116cfb2a8">
--->
