@@ -12,6 +12,26 @@
 
 > **Portfolio notice:** Corvantis Corporation is fictional. This project documents a proposed governance framework for educational and portfolio demonstration. It does not represent an actual engagement, approved corporate policy, production implementation, or completed enterprise control testing. Any illustrative data or scenarios must be labeled as such.
 
+## Section Index
+
+Use the links below to jump directly to any part of the project charter.
+
+- [Project Overview](#project-overview)
+- [1. Project Identification](#1-project-identification)
+- [2. Executive Summary](#2-executive-summary)
+- [3. Business Justification](#3-business-justification)
+- [4. Project Objectives](#4-project-objectives)
+- [5. Project Scope](#5-project-scope)
+- [6. Stakeholders and Responsibilities](#6-stakeholders-and-responsibilities)
+- [7. Project Deliverables](#7-project-deliverables)
+- [8. Project Timeline and Milestones](#8-project-timeline-and-milestones)
+- [9. Resources and Requirements](#9-resources-and-requirements)
+- [10. Risks, Assumptions, and Constraints](#10-risks-assumptions-and-constraints)
+- [11. Project Success Criteria](#11-project-success-criteria)
+- [12. Project Authorization](#12-project-authorization)
+
+---
+
 ## Project Overview
 
 Corvantis Corporation recognizes that digital recruitment, remote interviewing, artificial intelligence, and third-party staffing arrangements can introduce candidate identity and workforce-access risks. This initiative proposes a structured approach to identifying and managing candidate fraud risks throughout recruitment and employee onboarding.
