@@ -178,7 +178,7 @@ Documents candidate fraud and workforce identity risks, causes, events, conseque
 
 **7.4 Security Policy Framework**  
 Develops six proposed policies:
-1. Candidate Identity Verification Policy.
+1. [Candidate Identity Verification Policy](./Policy-01-Candidate-Identity-Verification-Policy.md).
 2. Employment and Credential Verification Policy.
 3. Remote Interview Security Policy.
 4. Third-Party Workforce Security Policy.
